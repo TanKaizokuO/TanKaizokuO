@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="228" viewBox="0 0 840 228" role="img" aria-labelledby="title desc">
+  <title id="title">Tanishq Bhattacharjee · Grand Line</title>
+  <desc id="desc">Gear 5 Luffy's Braille silhouette in the moon over an ocean chart.</desc>
+  <defs>
+    <linearGradient id="sea">
+      <stop offset="44%" stop-color="#f7f1e3"/>
+      <stop offset="100%" stop-color="#ccdfd9"/>
+    </linearGradient>
+    <clipPath id="frame"><rect width="840" height="228" rx="10"/></clipPath>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#a3bdb2" stroke-opacity=".64"/>
+    </pattern>
+    <pattern id="braille-dot" width="3" height="3" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#172a34"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="228" fill="url(#sea)"/>
+    <path d="M480 0H840V228H480Z" fill="url(#grid)"/>
+    <g fill="none" stroke="#a3bdb2" stroke-width="1.25">
+      <path d="M503-9C533 17 540 45 516 83S502 146 521 169 537 204 518 239m8-248c33 31 38 56 14 97s-17 58 2 81 21 48-2 70m9-248c35 30 44 60 17 101s-17 55 3 81 15 45-6 66"/>
+      <path d="M809-9c-27 31-20 57-3 81s13 33 12 57 15 52 40 68M832-9c-21 26-18 54 1 81s14 36 11 60"/>
+    </g>
+    <path d="M480 114h342M663 8v212" fill="none" stroke="#779992" stroke-dasharray="2 5"/>
+    <g transform="translate(663 114) scale(.80)">
+      <g stroke="#779992">
+        <circle r="105" fill="#e1ebe2"/>
+        <circle r="116" fill="none" stroke-dasharray="1 4"/>
+        <path d="M-123 0h13m220 0h13M0-113v-10m0 233v13M-84-84l5 5m158 158 5 5m-168 0 5-5m158-158 5-5" fill="none"/>
+      </g>
+      <path d="m0-128-4 8h8z" fill="#775821"/>
+      <g transform="translate(-680 -144)"><path fill="url(#braille-dot)" transform="translate(596 67.5)" d="
+        M69 9h6v3h-6z
+        M66 12h12v3h-12z M105 12h6v3h-6z
+        M63 15h15v3h-15z M102 15h9v3h-9z M120 15h6v3h-6z
+        M60 18h18v3h-18z M99 18h24v3h-24z
+        M60 21h18v3h-18z M99 21h24v3h-24z
+        M57 24h9v3h-9z M72 24h6v3h-6z M93 24h36v3h-36z M144 24h6v3h-6z
+        M57 27h6v3h-6z M93 27h33v3h-33z M138 27h15v3h-15z
+        M54 30h6v3h-6z M84 30h3v3h-3z M93 30h63v3h-63z
+        M51 33h9v3h-9z M87 33h48v3h-48z M141 33h24v3h-24z
+        M48 36h12v3h-12z M84 36h42v3h-42z M144 36h24v3h-24z
+        M48 39h15v3h-15z M87 39h36v3h-36z M144 39h24v3h-24z
+        M48 42h15v3h-15z M96 42h27v3h-27z M144 42h21v3h-21z
+        M48 45h15v3h-15z M84 45h39v3h-39z M138 45h27v3h-27z
+        M48 48h15v3h-15z M87 48h75v3h-75z
+        M51 51h18v3h-18z M93 51h66v3h-66z
+        M57 54h84v3h-84z M150 54h6v3h-6z
+        M66 57h78v3h-78z
+        M78 60h72v3h-72z
+        M75 63h6v3h-6z M84 63h69v3h-69z
+        M72 66h6v3h-6z M84 66h69v3h-69z
+        M69 69h9v3h-9z M84 69h48v3h-48z M135 69h18v3h-18z
+        M48 72h6v3h-6z M69 72h63v3h-63z M135 72h18v3h-18z
+        M30 75h27v3h-27z M69 75h60v3h-60z M141 75h6v3h-6z
+        M27 78h33v3h-33z M72 78h54v3h-54z M141 78h6v3h-6z
+        M24 81h39v3h-39z M72 81h48v3h-48z M141 81h6v3h-6z
+        M24 84h93v3h-93z M138 84h9v3h-9z
+        M24 87h9v3h-9z M42 87h81v3h-81z M138 87h9v3h-9z
+        M24 90h9v3h-9z M42 90h81v3h-81z M138 90h9v3h-9z
+        M21 93h12v3h-12z M51 93h72v3h-72z M135 93h12v3h-12z
+        M21 96h9v3h-9z M60 96h66v3h-66z M129 96h18v3h-18z
+        M21 99h9v3h-9z M63 99h63v3h-63z M129 99h18v3h-18z
+        M21 102h9v3h-9z M66 102h57v3h-57z M132 102h12v3h-12z
+        M21 105h9v3h-9z M69 105h60v3h-60z M132 105h18v3h-18z
+        M6 108h3v3h-3z M21 108h9v3h-9z M69 108h45v3h-45z M123 108h33v3h-33z
+        M3 111h9v3h-9z M21 111h9v3h-9z M69 111h27v3h-27z M99 111h12v3h-12z M120 111h9v3h-9z M153 111h6v3h-6z
+        M0 114h12v3h-12z M21 114h9v3h-9z M72 114h24v3h-24z M99 114h30v3h-30z M159 114h3v3h-3z
+        M0 117h30v3h-30z M72 117h24v3h-24z M102 117h24v3h-24z
+        M3 120h27v3h-27z M75 120h21v3h-21z M102 120h21v3h-21z
+        M9 123h21v3h-21z M75 123h21v3h-21z M102 123h6v3h-6z M120 123h6v3h-6z M129 123h6v3h-6z
+        M12 126h15v3h-15z M75 126h24v3h-24z M117 126h18v3h-18z
+        M15 129h12v3h-12z M75 129h27v3h-27z M117 129h18v3h-18z
+        M18 132h6v3h-6z M75 132h27v3h-27z M114 132h6v3h-6z M123 132h12v3h-12z
+        M18 135h3v3h-3z M78 135h24v3h-24z M114 135h3v3h-3z M126 135h9v3h-9z
+        M78 138h24v3h-24z M111 138h3v3h-3z M126 138h9v3h-9z
+        M78 141h33v3h-33z M129 141h9v3h-9z
+        M84 144h27v3h-27z
+        M87 147h21v3h-21z
+        M90 150h12v3h-12z"/></g>
+    </g>
+    <path d="M490 184c26 0 34-24 51-24s34 42 87 51 101 3 143-23c17-11 34-13 49-13" fill="none" stroke="#779992" stroke-width="1.4"/>
+    <g fill="#f7f1e3" stroke="#779992" stroke-width="1.4">
+      <circle cx="490" cy="184" r="3"/><circle cx="541" cy="160" r="3"/><circle cx="820" cy="175" r="3"/>
+    </g>
+    <path d="M40 46h20" stroke="#775821" stroke-width="2"/>
+    <text x="72" y="53" fill="#775821" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" letter-spacing="4">GRAND LINE</text>
+    <g fill="#152b39" font-family="Georgia, 'Times New Roman', serif" font-weight="700" letter-spacing="-1.7">
+      <text x="37" y="116" font-size="70">Tanishq</text>
+      <text x="37" y="180" font-size="64">Bhattacharjee</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="839" height="227" rx="9.5" fill="none" stroke="#c2cbbd"/>
+</svg>
