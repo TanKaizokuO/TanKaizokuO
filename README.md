@@ -29,7 +29,7 @@ I build software whose results you can check. I want users to see why a decision
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-#### <kbd>Full stack</kbd> &nbsp; [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu)
+#### <kbd>Full stack</kbd> &nbsp; [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu) &nbsp; <kbd><a href="https://sewa-setu-app.vercel.app">Live demo</a></kbd>
 
 Citizen applications and an officer review queue with evidence-backed document checks. A citizen finds a service by asking in Hindi, applies with a form pre-filled from DigiLocker, and every document is read and cross-checked against that form before submission. Officers then work a queue sorted by predicted SLA-breach risk, where each AI verdict is a per-field match or mismatch they can override, and district administrators see demand forecasts and the cases predicted to breach next.
 
