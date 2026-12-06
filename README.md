@@ -28,21 +28,21 @@ I build software whose results you can check. I want users to see why a decision
 
 #### <kbd>Full stack</kbd> &nbsp; [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu)
 
-<sub><code>BUILT</code></sub> Citizen applications and an officer review queue with evidence-backed document checks.
+Citizen applications and an officer review queue with evidence-backed document checks. A citizen finds a service by asking in Hindi, applies with a form pre-filled from DigiLocker, and every document is read and cross-checked against that form before submission. Officers then work a queue sorted by predicted SLA-breach risk, where each AI verdict is a per-field match or mismatch they can override, and district administrators see demand forecasts and the cases predicted to breach next.
 
-> <sub><code>PROOF</code></sub> Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototype that covered three end-to-end application workflows.
+Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototype that covered three end-to-end application workflows.
 
 #### <kbd>AI agents</kbd> &nbsp; [nakama_kun](https://github.com/TanKaizokuO/nakama_kun)
 
-<sub><code>BUILT</code></sub> A LangGraph coding agent with a separate verifier.
+A LangGraph coding agent with a separate verifier. A supervisor decomposes the goal and dispatches specialised Coder, Tester, Security, Retriever, Reviewer and Verifier agents, and every file write and command output is cross-checked against the workspace before the run moves on. Failures stay in memory for the rest of the loop, so the planner stops repeating a mistake it has already made.
 
-> <sub><code>PROOF</code></sub> Final reports use <kbd>[files observed on disk and parsed test results](https://github.com/TanKaizokuO/nakama_kun/blob/HEAD/docs/design/REPORTING_VALIDATION.md)</kbd>, not the agent’s recollection of what it ran.
+Final reports use <kbd>[files observed on disk and parsed test results](https://github.com/TanKaizokuO/nakama_kun/blob/HEAD/docs/design/REPORTING_VALIDATION.md)</kbd>, not the agent’s recollection of what it ran.
 
 #### <kbd>Deployment</kbd> &nbsp; [Relay](https://github.com/TanKaizokuO/relay)
 
-<sub><code>BUILT</code></sub> A background-job service packaged with Docker Compose, with retries, crash recovery, and Prometheus metrics.
+A background-job service packaged with Docker Compose, with retries, crash recovery, and Prometheus metrics. FastAPI accepts the job, Redis Streams carries it across high, normal and low priority queues, and a worker writes its effect and completion row in one PostgreSQL transaction, so a redelivered job cannot repeat that effect. A reaper claims entries left idle by a dead worker, a scheduler promotes delayed and retried jobs, and anything that exhausts its attempts lands in a dead-letter queue you can replay.
 
-> <sub><code>PROOF</code></sub> <kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/relay/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill.
+<kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/relay/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill.
 
 <p align="center">
   <a href="https://github.com/TanKaizokuO/sewa-setu#-screenshots">
@@ -98,10 +98,4 @@ Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Ru
 **[hue](https://github.com/TanKaizokuO/hue)** &nbsp;<kbd>Python&nbsp;·&nbsp;GTK4</kbd>\
 Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs.
 
-<p>
-  <sub><code>ALSO</code></sub>&nbsp;
-  <a href="https://github.com/TanKaizokuO/lld-kata"><img alt="lld-kata" src="https://img.shields.io/badge/lld--kata-15323f?style=flat-square" /></a>
-  <a href="https://github.com/TanKaizokuO/Sibyl_SQL"><img alt="Sibyl SQL" src="https://img.shields.io/badge/Sibyl_SQL-15323f?style=flat-square" /></a>
-  <a href="https://github.com/TanKaizokuO/research-assistant"><img alt="research-assistant" src="https://img.shields.io/badge/research--assistant-15323f?style=flat-square" /></a>
-  <a href="https://github.com/TanKaizokuO/contextprune"><img alt="contextprune" src="https://img.shields.io/badge/contextprune-15323f?style=flat-square" /></a>
-</p>
+**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [Sibyl SQL](https://github.com/TanKaizokuO/Sibyl_SQL) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [contextprune](https://github.com/TanKaizokuO/contextprune)
