@@ -5,9 +5,16 @@
     {
       "title": null,
       "rows": [
+        ["Role", "Software Engineer"],
+        ["Focus", "Applied AI, LLM Systems, Backend Infrastructure"],
+        ["Work", "AI Software Engineer Intern, Agrawal App Pvt Ltd"],
+        ["Research", "Research Intern, INSA Hauts-de-France (LAMIH)"]
+      ]
+    },
+    {
+      "title": null,
+      "rows": [
         ["OS", "Linux Mint 22.2, Android 15"],
-        ["Host", "Thousand Sunny"],
-        ["Kernel", "Gum-Gum No Mi (Paramecia)"],
         ["Shell", "zsh 5.9"],
         ["Editor", "Neovim, VSCode"]
       ]

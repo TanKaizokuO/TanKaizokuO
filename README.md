@@ -1,5 +1,7 @@
 <div align="center">
 
+### Software Engineer specialising in Applied AI, LLM Systems and Backend Infrastructure
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./dark_mode.svg" />
   <source media="(prefers-color-scheme: light)" srcset="./light_mode.svg" />
@@ -7,6 +9,14 @@
 </picture>
 
 </div>
+
+# Current Roles
+
+### AI Software Engineer Intern, Agrawal App Private Limited
+Production full-stack and backend engineering, cloud infrastructure, deployment and CI/CD, combined with AI integration and AI agent development; promoted from SDE Intern.
+
+### Research Intern, INSA Hauts-de-France (LAMIH), France
+Working under [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/), Associate Professor and member of the LAMIH laboratory, in a research environment focused on computer vision, deep learning and applied AI; topic: verified, concept-grounded explanations for visual recognition.
 
 # Featured Projects
 
