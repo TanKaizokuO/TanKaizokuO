@@ -19,6 +19,9 @@ I build software whose results you can check. I want users to see why a decision
   <a href="#engineering-log"><img alt="Projects" src="https://img.shields.io/badge/Projects-15323f?style=flat-square" /></a>
 </p>
 
+> **AI Software Engineer Intern · Agrawal App Pvt. Ltd.**<br />
+> <sub>Engineering on [Agrawal App](https://www.agrawal.app), one home for the Agrawal community.</sub>
+
 > **Research Intern · INSA Hauts-de-France (LAMIH)**<br />
 > <sub>Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).</sub>
 
