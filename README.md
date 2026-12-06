@@ -36,4 +36,4 @@ Wallpaper-to-theme engine with a CLI and GTK4 GUI: generates a palette, checks c
 Conversational Postgres agent: LangChain ReAct plans multi-step SQL while PostgreSQL Row-Level Security enforces access control at the database kernel.
 
 ### [backend-curriculum](https://github.com/TanKaizokuO/backend-curriculum)
-Sixteen lessons that build one JSON API, from a raw socket to a deployed container. Python with FastAPI, parallel JavaScript/Express track.
+Twenty-eight lessons that build one JSON API, from a raw socket to a deployed container, then through testing, scaling, security and distributed systems. Python with FastAPI, parallel JavaScript/Express track.
