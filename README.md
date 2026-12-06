@@ -20,9 +20,6 @@ Working under [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/), Associate 
 
 # Featured Projects
 
-### [BioMedical_QA](https://github.com/TanKaizokuO/BioMedical_QA)
-Evidence-grounded biomedical QA: answers as atomic claims attributed to source passages, with a faithfulness verifier and an attribution eval harness; joint claim and citation generation beats post-hoc attribution by +0.140 citation F1 (95% CI [+0.075, +0.207], 99 queries).
-
 ### [nakama_kun](https://github.com/TanKaizokuO/nakama_kun)
 Verification-driven autonomous coding agent on LangGraph: validates every mutation against the workspace and grounds reports in an immutable evidence store.
 
