@@ -19,7 +19,7 @@ I build software whose results you can check. I want users to see why a decision
 ### Full stack · [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu)
 
 **Built:** Citizen applications and an officer review queue with evidence-backed document checks.\
-**Proof:** Three end-to-end application workflows in a solo, 30-hour hackathon prototype.
+**Proof:** Placed **first at the Sewa Setu hackathon** with a solo, 30-hour prototype that covered three end-to-end application workflows.
 
 ### AI agents · [nakama_kun](https://github.com/TanKaizokuO/nakama_kun)
 
@@ -42,4 +42,10 @@ I build software whose results you can check. I want users to see why a decision
 **Agents:** LangGraph, PyTorch, RAG, MCP\
 **Run:** Go, Redis, Docker, Linux, AWS
 
-**More work:** [llm-server](https://github.com/TanKaizokuO/llm-server) · [Project Sauron](https://github.com/TanKaizokuO/Project-Sauron) · [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [Sibyl SQL](https://github.com/TanKaizokuO/Sibyl_SQL) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [contextprune](https://github.com/TanKaizokuO/contextprune) · [hue](https://github.com/TanKaizokuO/hue)
+## More work
+
+- **[llm-server](https://github.com/TanKaizokuO/llm-server)** — Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware.
+- **[Project Sauron](https://github.com/TanKaizokuO/Project-Sauron)** — Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project-Sauron/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
+- **[hue](https://github.com/TanKaizokuO/hue)** — Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs.
+
+**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [Sibyl SQL](https://github.com/TanKaizokuO/Sibyl_SQL) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [contextprune](https://github.com/TanKaizokuO/contextprune)
