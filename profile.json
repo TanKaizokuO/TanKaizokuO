@@ -22,8 +22,8 @@
     {
       "title": null,
       "rows": [
-        ["Languages", "Python, TypeScript, Rust, Go, C, SQL, Shell"],
-        ["Backend", "FastAPI, Node, PostgreSQL, Docker"],
+        ["Languages", "Python, TypeScript, Rust, Go, C++, C, SQL"],
+        ["Backend", "FastAPI, Node, PostgreSQL, Redis, Docker"],
         ["AI / ML", "PyTorch, LangGraph, MCP, RAG, vLLM"],
         ["Frontend", "React, Next.js, Tailwind, GTK4"]
       ]
