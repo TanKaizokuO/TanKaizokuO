@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="176" viewBox="0 0 840 176" role="img" aria-labelledby="title description">
+  <title id="title">Grand Line engineering log</title>
+  <desc id="description">A plotted course crosses a marine chart and passes a compass rose.</desc>
+  <style>
+    @keyframes plot-course {
+      from { stroke-dashoffset: 100; }
+      to { stroke-dashoffset: 0; }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .course { animation: plot-course 1.3s cubic-bezier(.22, 1, .36, 1) both; }
+    }
+  </style>
+  <defs>
+    <clipPath id="frame"><rect width="840" height="176" rx="12"/></clipPath>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#385363" stroke-width="1"/>
+    </pattern>
+    <path id="track" pathLength="100" d="M365 134C401 134 420 111 449 111S489 137 524 137C564 137 557 62 604 62S653 105 693 105C728 105 744 41 787 41"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="840" height="176" fill="#102331"/>
+    <path d="M360 0H840V176H360Z" fill="url(#grid)" opacity=".55"/>
+    <g fill="none" stroke="#355565">
+      <path d="M390-6C421 26 430 64 414 92S385 137 402 182M415-6C448 22 461 60 445 91S422 142 438 181M444-6C478 23 493 54 480 84S450 137 470 182M476-6C510 27 521 57 509 83S480 137 504 182"/>
+      <path d="M756-7C729 21 731 47 759 67S811 94 809 123 773 154 778 183M791-8C761 19 767 43 792 60S840 85 843 107M840 139C824 152 810 159 813 182"/>
+    </g>
+    <g transform="translate(665 86)" fill="none" stroke="#547282">
+      <circle r="75"/>
+      <circle r="56" stroke-dasharray="1 5"/>
+      <circle r="44"/>
+      <path d="M-83 0H83M0-83V83M-53-53 53 53M-53 53 53-53" opacity=".55"/>
+      <path d="M0-47 9-9 35 0 9 9 0 47-9 9-35 0-9-9Z" fill="#163646" stroke="#8ba8ae"/>
+      <path d="M0-47V0L9-9Z" fill="#e8b678" stroke="none"/>
+      <path d="M-35 0H0L-9 9ZM0 47V0L9 9Z" fill="#547282" stroke="none"/>
+      <circle r="2.5" fill="#e8b678" stroke="none"/>
+    </g>
+    <g fill="none" stroke-linecap="round">
+      <use href="#track" stroke="#527b83" stroke-width="4" opacity=".25"/>
+      <use href="#track" class="course" stroke="#85d9cb" stroke-width="2" stroke-dasharray="100"/>
+    </g>
+    <g fill="#102331" stroke="#85d9cb" stroke-width="2">
+      <circle cx="365" cy="134" r="4"/>
+      <circle cx="449" cy="111" r="4"/>
+      <circle cx="524" cy="137" r="4"/>
+      <circle cx="604" cy="62" r="4"/>
+      <circle cx="693" cy="105" r="4"/>
+    </g>
+    <circle cx="787" cy="41" r="11" fill="none" stroke="#e8b678" opacity=".62"/>
+    <circle cx="787" cy="41" r="4.5" fill="#e8b678"/>
+    <text x="36" y="98" fill="#f5e8d4" font-family="Georgia, serif" font-size="60" letter-spacing="-1.4">Grand Line</text>
+    <path d="M39 127H60" stroke="#e8b678" stroke-width="2"/>
+    <text x="71" y="133" fill="#b4d0d0" font-family="system-ui, sans-serif" font-size="17" font-weight="600" letter-spacing="2.5">ENGINEERING LOG</text>
+  </g>
+  <rect x=".5" y=".5" width="839" height="175" rx="11.5" fill="none" stroke="#355565"/>
+</svg>
