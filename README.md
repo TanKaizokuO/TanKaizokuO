@@ -114,7 +114,7 @@ A background-job service packaged with Docker Compose, with retries, crash recov
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-**[llm-server](https://github.com/TanKaizokuO/llm-server)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server</kbd>\
+**[hakari](https://github.com/TanKaizokuO/hakari)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server</kbd>\
 Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware.
 
 **[Project Sauron](https://github.com/TanKaizokuO/Project-Sauron)** &nbsp;<kbd>0.900&nbsp;F1&nbsp;·&nbsp;DPDP&nbsp;Act&nbsp;2023</kbd>\
