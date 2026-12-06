@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """Render a neofetch-style GitHub profile card (dark_mode.svg / light_mode.svg).
 
-Static lines come from profile.json, the GitHub Stats block is fetched live from
-the GraphQL API. Line-of-code totals are walked per repository and cached in
-loc_cache.json so daily runs stay cheap.
+Static lines come from profile.json; the GitHub Stats block is fetched live from
+the GraphQL API.
 
     GITHUB_TOKEN=<pat> USER_NAME=<login> python3 generate.py
     python3 generate.py --demo        # no network, placeholder numbers
@@ -21,7 +20,6 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 API = "https://api.github.com/graphql"
-CACHE = ROOT / "loc_cache.json"
 
 # ---------------------------------------------------------------- layout ------
 
@@ -91,7 +89,6 @@ def graphql(query: str, variables: dict, token: str) -> dict:
 USER_Q = """
 query ($login: String!) {
   user(login: $login) {
-    id
     createdAt
     followers { totalCount }
     repositories(ownerAffiliations: OWNER) { totalCount }
@@ -115,27 +112,7 @@ query ($login: String!, $cursor: String) {
     ) {
       pageInfo { hasNextPage endCursor }
       nodes {
-        nameWithOwner
         stargazerCount
-        defaultBranchRef { target { ... on Commit { oid } } }
-      }
-    }
-  }
-}
-"""
-
-COMMITS_Q = """
-query ($owner: String!, $name: String!, $id: ID!, $cursor: String) {
-  repository(owner: $owner, name: $name) {
-    defaultBranchRef {
-      target {
-        ... on Commit {
-          history(first: 100, after: $cursor, author: {id: $id}) {
-            totalCount
-            pageInfo { hasNextPage endCursor }
-            nodes { additions deletions }
-          }
-        }
       }
     }
   }
@@ -172,36 +149,11 @@ def lifetime_commits(login: str, created: datetime, token: str) -> int:
     return total
 
 
-def repo_loc(name_with_owner: str, user_id: str, token: str) -> tuple[int, int, int]:
-    owner, name = name_with_owner.split("/", 1)
-    adds = dels = commits = 0
-    cursor = None
-    while True:
-        data = graphql(
-            COMMITS_Q,
-            {"owner": owner, "name": name, "id": user_id, "cursor": cursor},
-            token,
-        )
-        branch = data["repository"]["defaultBranchRef"]
-        if not branch:
-            break
-        hist = branch["target"]["history"]
-        commits = hist["totalCount"]
-        for node in hist["nodes"]:
-            adds += node["additions"]
-            dels += node["deletions"]
-        if not hist["pageInfo"]["hasNextPage"]:
-            break
-        cursor = hist["pageInfo"]["endCursor"]
-    return adds, dels, commits
-
-
 def fetch_stats(login: str, token: str) -> dict:
     user = graphql(USER_Q, {"login": login}, token)["user"]
     created = datetime.fromisoformat(user["createdAt"].replace("Z", "+00:00"))
 
     stars = 0
-    repos: list[tuple[str, str]] = []
     cursor = None
     while True:
         page = graphql(REPOS_Q, {"login": login, "cursor": cursor}, token)["user"][
@@ -209,25 +161,9 @@ def fetch_stats(login: str, token: str) -> dict:
         ]
         for node in page["nodes"]:
             stars += node["stargazerCount"]
-            branch = node["defaultBranchRef"]
-            if branch:
-                repos.append((node["nameWithOwner"], branch["target"]["oid"]))
         if not page["pageInfo"]["hasNextPage"]:
             break
         cursor = page["pageInfo"]["endCursor"]
-
-    cache = json.loads(CACHE.read_text()) if CACHE.exists() else {}
-    fresh: dict[str, dict] = {}
-    adds = dels = 0
-    for name, head in repos:
-        hit = cache.get(name)
-        if not hit or hit.get("oid") != head:
-            a, d, _ = repo_loc(name, user["id"], token)
-            hit = {"oid": head, "additions": a, "deletions": d}
-        fresh[name] = hit
-        adds += hit["additions"]
-        dels += hit["deletions"]
-    CACHE.write_text(json.dumps(fresh, indent=1, sort_keys=True) + "\n")
 
     return {
         "created": created,
@@ -236,8 +172,6 @@ def fetch_stats(login: str, token: str) -> dict:
         "followers": user["followers"]["totalCount"],
         "stars": stars,
         "commits": lifetime_commits(login, created, token),
-        "additions": adds,
-        "deletions": dels,
     }
 
 
@@ -249,8 +183,6 @@ def demo_stats() -> dict:
         "followers": 196,
         "stars": 342,
         "commits": 2116,
-        "additions": 523178,
-        "deletions": 76902,
     }
 
 
@@ -328,17 +260,6 @@ def build_lines(profile: dict, stats: dict) -> list[dict]:
     row("Stars", [(f"{stars_fmt(stats)}", "value")])
     row("Followers", [(f"{stats['followers']:,}", "value")])
     row("Commits", [(f"{stats['commits']:,}", "value")])
-    loc = stats["additions"] - stats["deletions"]
-    row(
-        "Lines of Code",
-        [
-            (f"{loc:,} ( ", "value"),
-            (f"{stats['additions']:,}++", "add"),
-            (", ", "value"),
-            (f"{stats['deletions']:,}--", "del"),
-            (" )", "value"),
-        ],
-    )
     while lines and not lines[-1]["segs"]:
         lines.pop()
     return lines
