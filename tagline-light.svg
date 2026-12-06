@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="374" height="30" viewBox="0 0 374 30" role="img" aria-label="Full stack · AI agents · Deployment">
+  <defs>
+    <clipPath id="type"><rect class="rev" x="24" y="0" width="336" height="30"/></clipPath>
+    <style>
+      .arrow{animation:fade .6s ease-out both}
+      @keyframes fade{from{opacity:0}to{opacity:1}}
+      .rev{transform-box:fill-box;transform-origin:left;animation:type 2.3s .3s steps(35,end) both}
+      @keyframes type{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .cursor{animation:march 2.3s .3s steps(35,end) both,blink 1.05s step-end 2.6s infinite}
+      @keyframes march{from{transform:translateX(0)}to{transform:translateX(336px)}}
+      @keyframes blink{0%,50%{opacity:1}51%,100%{opacity:0}}
+      @media (prefers-reduced-motion:reduce){*{animation:none!important}.cursor{display:none}}
+    </style>
+  </defs>
+  <path class="arrow" d="M5 9.5l6 5.5-6 5.5" fill="none" stroke="#775821" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <g clip-path="url(#type)">
+    <text x="24" y="20.5" textLength="336" lengthAdjust="spacing" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="15.5" fill="#2c3f48">Full stack · AI agents · Deployment</text>
+  </g>
+  <rect class="cursor" x="24" y="7" width="9" height="15" fill="#775821" opacity=".85"/>
+</svg>

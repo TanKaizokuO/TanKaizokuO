@@ -6,6 +6,10 @@
       <stop offset="44%" stop-color="#102331"/>
       <stop offset="100%" stop-color="#185056"/>
     </linearGradient>
+    <radialGradient id="halo">
+      <stop offset="42%" stop-color="#d9b779" stop-opacity=".34"/>
+      <stop offset="100%" stop-color="#d9b779" stop-opacity="0"/>
+    </radialGradient>
     <clipPath id="frame"><rect width="840" height="228" rx="10"/></clipPath>
     <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
       <path d="M24 0H0V24" fill="none" stroke="#36646a" stroke-opacity=".64"/>
@@ -13,22 +17,50 @@
     <pattern id="braille-dot" width="3" height="3" patternUnits="userSpaceOnUse">
       <circle cx="1.5" cy="1.5" r="1.2" fill="#ecece2"/>
     </pattern>
+    <style>
+    .cur{animation:drift 17s ease-in-out infinite}
+    .c2{animation-duration:23s;animation-direction:reverse}
+    @keyframes drift{0%,100%{transform:translateX(-4px)}50%{transform:translateX(5px)}}
+    .halo{transform-box:fill-box;transform-origin:center;animation:breathe 7.5s ease-in-out infinite}
+    @keyframes breathe{0%,100%{opacity:.58;transform:scale(.97)}50%{opacity:1;transform:scale(1.06)}}
+    .ring{transform-box:fill-box;transform-origin:center;animation:spin 64s linear infinite reverse}
+    .ticks{transform-box:fill-box;transform-origin:center;animation:spin 96s linear infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}
+    .needle{transform-box:fill-box;transform-origin:center;animation:sway 11s ease-in-out infinite}
+    @keyframes sway{0%,100%{transform:rotate(-7deg)}50%{transform:rotate(7deg)}}
+    .route{stroke-dasharray:361;animation:chart 2.2s .25s ease-out both}
+    @keyframes chart{from{stroke-dashoffset:361}to{stroke-dashoffset:0}}
+    .sail{stroke-dasharray:16 345;stroke-linecap:round;animation:sail 11s 2.1s linear infinite both}
+    @keyframes sail{from{stroke-dashoffset:0}to{stroke-dashoffset:-361}}
+    .rule{stroke-dasharray:20;animation:ruled .7s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes ruled{from{stroke-dashoffset:20}to{stroke-dashoffset:0}}
+    .kicker{animation:kick 1.2s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes kick{from{opacity:0;letter-spacing:13px}to{opacity:1;letter-spacing:4px}}
+    .n1{animation:rise .95s .12s cubic-bezier(.2,.7,.2,1) both}
+    .n2{animation:rise .95s .26s cubic-bezier(.2,.7,.2,1) both}
+    @keyframes rise{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+    @media (prefers-reduced-motion:reduce){*{animation:none!important}}
+    </style>
   </defs>
   <g clip-path="url(#frame)">
     <rect width="840" height="228" fill="url(#sea)"/>
     <path d="M480 0H840V228H480Z" fill="url(#grid)"/>
     <g fill="none" stroke="#36646a" stroke-width="1.25">
-      <path d="M503-9C533 17 540 45 516 83S502 146 521 169 537 204 518 239m8-248c33 31 38 56 14 97s-17 58 2 81 21 48-2 70m9-248c35 30 44 60 17 101s-17 55 3 81 15 45-6 66"/>
-      <path d="M809-9c-27 31-20 57-3 81s13 33 12 57 15 52 40 68M832-9c-21 26-18 54 1 81s14 36 11 60"/>
+      <path class="cur c1" d="M503-9C533 17 540 45 516 83S502 146 521 169 537 204 518 239m8-248c33 31 38 56 14 97s-17 58 2 81 21 48-2 70m9-248c35 30 44 60 17 101s-17 55 3 81 15 45-6 66"/>
+      <path class="cur c2" d="M809-9c-27 31-20 57-3 81s13 33 12 57 15 52 40 68M832-9c-21 26-18 54 1 81s14 36 11 60"/>
     </g>
     <path d="M480 114h342M663 8v212" fill="none" stroke="#74958f" stroke-dasharray="2 5"/>
     <g transform="translate(663 114) scale(.80)">
+      <circle class="halo" r="152" fill="url(#halo)"/>
       <g stroke="#74958f">
         <circle r="105" fill="#244750"/>
-        <circle r="116" fill="none" stroke-dasharray="1 4"/>
-        <path d="M-123 0h13m220 0h13M0-113v-10m0 233v13M-84-84l5 5m158 158 5 5m-168 0 5-5m158-158 5-5" fill="none"/>
+        <circle class="ring" r="116" fill="none" stroke-dasharray="1 4"/>
+        <path class="ticks" d="M-123 0h13m220 0h13M0-113v-10m0 233v13M-84-84l5 5m158 158 5 5m-168 0 5-5m158-158 5-5" fill="none"/>
       </g>
-      <path d="m0-128-4 8h8z" fill="#d9b779"/>
+      <g class="needle">
+        <circle r="128" fill="none"/>
+        <path d="m0-128-4 8h8z" fill="#d9b779"/>
+      </g>
       <g transform="translate(-680 -144)"><path fill="url(#braille-dot)" transform="translate(596 67.5)" d="
         M69 9h6v3h-6z
         M66 12h12v3h-12z M105 12h6v3h-6z
@@ -79,15 +111,16 @@
         M87 147h21v3h-21z
         M90 150h12v3h-12z"/></g>
     </g>
-    <path d="M490 184c26 0 34-24 51-24s34 42 87 51 101 3 143-23c17-11 34-13 49-13" fill="none" stroke="#74958f" stroke-width="1.4"/>
+    <path class="route" d="M490 184c26 0 34-24 51-24s34 42 87 51 101 3 143-23c17-11 34-13 49-13" fill="none" stroke="#74958f" stroke-width="1.4"/>
+    <path class="sail" d="M490 184c26 0 34-24 51-24s34 42 87 51 101 3 143-23c17-11 34-13 49-13" fill="none" stroke="#d9b779" stroke-width="2.6"/>
     <g fill="#102331" stroke="#74958f" stroke-width="1.4">
       <circle cx="490" cy="184" r="3"/><circle cx="541" cy="160" r="3"/><circle cx="820" cy="175" r="3"/>
     </g>
-    <path d="M40 46h20" stroke="#d9b779" stroke-width="2"/>
-    <text x="72" y="53" fill="#d9b779" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" letter-spacing="4">GRAND LINE</text>
+    <path class="rule" d="M40 46h20" stroke="#d9b779" stroke-width="2"/>
+    <text class="kicker" x="72" y="53" fill="#d9b779" font-family="ui-monospace, Consolas, 'Liberation Mono', monospace" font-size="21" font-weight="600" letter-spacing="4">GRAND LINE</text>
     <g fill="#f5e8d4" font-family="Georgia, 'Times New Roman', serif" font-weight="700" letter-spacing="-1.7">
-      <text x="37" y="116" font-size="70">Tanishq</text>
-      <text x="37" y="180" font-size="64">Bhattacharjee</text>
+      <text class="n1" x="37" y="116" font-size="70">Tanishq</text>
+      <text class="n2" x="37" y="180" font-size="64">Bhattacharjee</text>
     </g>
   </g>
   <rect x=".5" y=".5" width="839" height="227" rx="9.5" fill="none" stroke="#3c5967"/>

@@ -6,7 +6,10 @@
   </picture>
 </h1>
 
-**Full stack · AI agents · Deployment**
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./tagline.svg" />
+  <img src="./tagline-light.svg" width="374" alt="Full stack · AI agents · Deployment" />
+</picture>
 
 I build software whose results you can check. I want users to see why a decision was made, agents to show what they changed, and systems to recover when something fails.
 
@@ -15,6 +18,8 @@ I build software whose results you can check. I want users to see why a decision
 **Research Intern · INSA Hauts-de-France (LAMIH)** — Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).
 
 ## Engineering Log
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
 ### Full stack · [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu)
 
@@ -32,17 +37,49 @@ I build software whose results you can check. I want users to see why a decision
 **Proof:** [0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/relay/blob/HEAD/bench/RESULTS.md#chaos-test) in a single-machine test with eight worker kills and one reaper kill.
 
 <p align="center">
-  <a href="https://github.com/TanKaizokuO/sewa-setu#-screenshots"><img width="560" src="./officer-queue.png" alt="Sewa Setu officer queue showing application status, document-check results, and deadline risk" /></a><br />
+  <a href="https://github.com/TanKaizokuO/sewa-setu#-screenshots">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./officer-queue-dark.png" />
+      <img width="560" src="./officer-queue.png" alt="Sewa Setu officer queue showing application status, document-check results, and deadline risk" />
+    </picture>
+  </a><br />
   <sub>Sewa Setu officer queue · hackathon demo with synthetic data</sub>
 </p>
 
 ## My Arsenal
 
-**Build:** TypeScript, React, Next.js, Python, FastAPI, PostgreSQL\
-**Agents:** LangGraph, PyTorch, RAG, MCP\
-**Run:** Go, Redis, Docker, Linux, AWS
+<picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
+
+<p>
+  <strong>Build</strong><br />
+  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-15323f?style=flat-square&logo=typescript&logoColor=d9b779" />
+  <img alt="React" src="https://img.shields.io/badge/React-15323f?style=flat-square&logo=react&logoColor=d9b779" />
+  <img alt="Next.js" src="https://img.shields.io/badge/Next.js-15323f?style=flat-square&logo=nextdotjs&logoColor=d9b779" />
+  <img alt="Python" src="https://img.shields.io/badge/Python-15323f?style=flat-square&logo=python&logoColor=d9b779" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-15323f?style=flat-square&logo=fastapi&logoColor=d9b779" />
+  <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-15323f?style=flat-square&logo=postgresql&logoColor=d9b779" />
+</p>
+
+<p>
+  <strong>Agents</strong><br />
+  <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-15323f?style=flat-square&logo=langchain&logoColor=d9b779" />
+  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-15323f?style=flat-square&logo=pytorch&logoColor=d9b779" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-15323f?style=flat-square&logo=modelcontextprotocol&logoColor=d9b779" />
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-15323f?style=flat-square" />
+</p>
+
+<p>
+  <strong>Run</strong><br />
+  <img alt="Go" src="https://img.shields.io/badge/Go-15323f?style=flat-square&logo=go&logoColor=d9b779" />
+  <img alt="Redis" src="https://img.shields.io/badge/Redis-15323f?style=flat-square&logo=redis&logoColor=d9b779" />
+  <img alt="Docker" src="https://img.shields.io/badge/Docker-15323f?style=flat-square&logo=docker&logoColor=d9b779" />
+  <img alt="Linux" src="https://img.shields.io/badge/Linux-15323f?style=flat-square&logo=linux&logoColor=d9b779" />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-15323f?style=flat-square" />
+</p>
 
 ## More work
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
 - **[llm-server](https://github.com/TanKaizokuO/llm-server)** — Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware.
 - **[Project Sauron](https://github.com/TanKaizokuO/Project-Sauron)** — Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project-Sauron/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
