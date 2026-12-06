@@ -13,28 +13,36 @@
 
 I build software whose results you can check. I want users to see why a decision was made, agents to show what they changed, and systems to recover when something fails.
 
-[LinkedIn](https://www.linkedin.com/in/tanishq-bhattacharjee-44ba7b325/) · [Email](mailto:tanishqbhattacharjee03@gmail.com) · [Projects](#engineering-log)
+<p>
+  <a href="https://www.linkedin.com/in/tanishq-bhattacharjee-44ba7b325/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-15323f?style=flat-square" /></a>
+  <a href="mailto:tanishqbhattacharjee03@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-15323f?style=flat-square" /></a>
+  <a href="#engineering-log"><img alt="Projects" src="https://img.shields.io/badge/Projects-15323f?style=flat-square" /></a>
+</p>
 
-**Research Intern · INSA Hauts-de-France (LAMIH)** — Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).
+> **Research Intern · INSA Hauts-de-France (LAMIH)**<br />
+> <sub>Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).</sub>
 
-## Engineering Log
+### Engineering Log
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-### Full stack · [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu)
+#### <kbd>Full stack</kbd> &nbsp; [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu)
 
-**Built:** Citizen applications and an officer review queue with evidence-backed document checks.\
-**Proof:** Placed **first at the Sewa Setu hackathon** with a solo, 30-hour prototype that covered three end-to-end application workflows.
+<sub><code>BUILT</code></sub> Citizen applications and an officer review queue with evidence-backed document checks.
 
-### AI agents · [nakama_kun](https://github.com/TanKaizokuO/nakama_kun)
+> <sub><code>PROOF</code></sub> Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototype that covered three end-to-end application workflows.
 
-**Built:** A LangGraph coding agent with a separate verifier.\
-**Proof:** Final reports use [files observed on disk and parsed test results](https://github.com/TanKaizokuO/nakama_kun/blob/HEAD/docs/design/REPORTING_VALIDATION.md), not the agent’s recollection of what it ran.
+#### <kbd>AI agents</kbd> &nbsp; [nakama_kun](https://github.com/TanKaizokuO/nakama_kun)
 
-### Deployment · [Relay](https://github.com/TanKaizokuO/relay)
+<sub><code>BUILT</code></sub> A LangGraph coding agent with a separate verifier.
 
-**Built:** A background-job service packaged with Docker Compose, with retries, crash recovery, and Prometheus metrics.\
-**Proof:** [0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/relay/blob/HEAD/bench/RESULTS.md#chaos-test) in a single-machine test with eight worker kills and one reaper kill.
+> <sub><code>PROOF</code></sub> Final reports use <kbd>[files observed on disk and parsed test results](https://github.com/TanKaizokuO/nakama_kun/blob/HEAD/docs/design/REPORTING_VALIDATION.md)</kbd>, not the agent’s recollection of what it ran.
+
+#### <kbd>Deployment</kbd> &nbsp; [Relay](https://github.com/TanKaizokuO/relay)
+
+<sub><code>BUILT</code></sub> A background-job service packaged with Docker Compose, with retries, crash recovery, and Prometheus metrics.
+
+> <sub><code>PROOF</code></sub> <kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/relay/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill.
 
 <p align="center">
   <a href="https://github.com/TanKaizokuO/sewa-setu#-screenshots">
@@ -46,12 +54,12 @@ I build software whose results you can check. I want users to see why a decision
   <sub>Sewa Setu officer queue · hackathon demo with synthetic data</sub>
 </p>
 
-## My Arsenal
+### My Arsenal
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
 <p>
-  <strong>Build</strong><br />
+  <sub><code>BUILD</code></sub><br />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-15323f?style=flat-square&logo=typescript&logoColor=d9b779" />
   <img alt="React" src="https://img.shields.io/badge/React-15323f?style=flat-square&logo=react&logoColor=d9b779" />
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-15323f?style=flat-square&logo=nextdotjs&logoColor=d9b779" />
@@ -61,7 +69,7 @@ I build software whose results you can check. I want users to see why a decision
 </p>
 
 <p>
-  <strong>Agents</strong><br />
+  <sub><code>AGENTS</code></sub><br />
   <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-15323f?style=flat-square&logo=langchain&logoColor=d9b779" />
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-15323f?style=flat-square&logo=pytorch&logoColor=d9b779" />
   <img alt="MCP" src="https://img.shields.io/badge/MCP-15323f?style=flat-square&logo=modelcontextprotocol&logoColor=d9b779" />
@@ -69,7 +77,7 @@ I build software whose results you can check. I want users to see why a decision
 </p>
 
 <p>
-  <strong>Run</strong><br />
+  <sub><code>RUN</code></sub><br />
   <img alt="Go" src="https://img.shields.io/badge/Go-15323f?style=flat-square&logo=go&logoColor=d9b779" />
   <img alt="Redis" src="https://img.shields.io/badge/Redis-15323f?style=flat-square&logo=redis&logoColor=d9b779" />
   <img alt="Docker" src="https://img.shields.io/badge/Docker-15323f?style=flat-square&logo=docker&logoColor=d9b779" />
@@ -77,12 +85,23 @@ I build software whose results you can check. I want users to see why a decision
   <img alt="AWS" src="https://img.shields.io/badge/AWS-15323f?style=flat-square" />
 </p>
 
-## More work
+### More work
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-- **[llm-server](https://github.com/TanKaizokuO/llm-server)** — Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware.
-- **[Project Sauron](https://github.com/TanKaizokuO/Project-Sauron)** — Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project-Sauron/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
-- **[hue](https://github.com/TanKaizokuO/hue)** — Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs.
+**[llm-server](https://github.com/TanKaizokuO/llm-server)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server</kbd>\
+Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware.
 
-**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [Sibyl SQL](https://github.com/TanKaizokuO/Sibyl_SQL) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [contextprune](https://github.com/TanKaizokuO/contextprune)
+**[Project Sauron](https://github.com/TanKaizokuO/Project-Sauron)** &nbsp;<kbd>0.900&nbsp;F1&nbsp;·&nbsp;DPDP&nbsp;Act&nbsp;2023</kbd>\
+Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project-Sauron/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
+
+**[hue](https://github.com/TanKaizokuO/hue)** &nbsp;<kbd>Python&nbsp;·&nbsp;GTK4</kbd>\
+Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs.
+
+<p>
+  <sub><code>ALSO</code></sub>&nbsp;
+  <a href="https://github.com/TanKaizokuO/lld-kata"><img alt="lld-kata" src="https://img.shields.io/badge/lld--kata-15323f?style=flat-square" /></a>
+  <a href="https://github.com/TanKaizokuO/Sibyl_SQL"><img alt="Sibyl SQL" src="https://img.shields.io/badge/Sibyl_SQL-15323f?style=flat-square" /></a>
+  <a href="https://github.com/TanKaizokuO/research-assistant"><img alt="research-assistant" src="https://img.shields.io/badge/research--assistant-15323f?style=flat-square" /></a>
+  <a href="https://github.com/TanKaizokuO/contextprune"><img alt="contextprune" src="https://img.shields.io/badge/contextprune-15323f?style=flat-square" /></a>
+</p>
