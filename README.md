@@ -20,20 +20,22 @@ Working under [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/), Associate 
 
 # Featured Projects
 
+### [BioMedical_QA](https://github.com/TanKaizokuO/BioMedical_QA)
+Evidence-grounded biomedical QA: answers as atomic claims attributed to source passages, with a faithfulness verifier and an attribution eval harness; joint claim and citation generation beats post-hoc attribution by +0.140 citation F1 (95% CI [+0.075, +0.207], 99 queries).
+
 ### [nakama_kun](https://github.com/TanKaizokuO/nakama_kun)
 Verification-driven autonomous coding agent on LangGraph: validates every mutation against the workspace and grounds reports in an immutable evidence store.
 
-### [research-assistant](https://github.com/TanKaizokuO/research-assistant)
-Multi-source research agent on LangGraph: hybrid dense + sparse RAG over user PDFs, live arXiv/Semantic Scholar/web search, and page-attributed citations streamed over SSE.
+### [relay](https://github.com/TanKaizokuO/relay)
+Background-job service on FastAPI, Redis Streams and PostgreSQL: idempotent enqueue, per-priority streams, retries with backoff, a reaper for crashed workers and a dead-letter queue; in a single-machine run it lost 0 of 2,000 jobs across 8 worker SIGKILLs and one reaper SIGKILL.
 
-### [BioMedical_QA](https://github.com/TanKaizokuO/BioMedical_QA)
-Evidence-grounded biomedical QA: answers as atomic claims attributed to source passages, with a faithfulness verifier and a full attribution eval harness.
+### [llm-server](https://github.com/TanKaizokuO/llm-server)
+Supervisor for local GGUF models in Go: serves them over Ollama- and OpenAI-compatible HTTP APIs, admits concurrent requests through sync.Cond-gated slots, and finds the GPU offload that fits by bisecting against real launch failures instead of estimating VRAM.
 
-### [hue](https://github.com/TanKaizokuO/hue)
-Wallpaper-to-theme engine with a CLI and GTK4 GUI: generates a palette, checks contrast, and applies it to detected Linux apps through journalled hooks with one-step undo.
+### [Project Sauron](https://github.com/TanKaizokuO/Project-Sauron)
+Scanner that maps personal-data mishandling in a target application to India's DPDP Act 2023 and DPDP Rules 2025 as source-anchored findings, scoring F1 0.900 (45 TP, 8 FP, 2 FN) against a 47-issue OWASP Juice Shop reference.
 
-### [Sibyl-SQL](https://github.com/TanKaizokuO/Sibyl_SQL)
-Conversational Postgres agent: LangChain ReAct plans multi-step SQL while PostgreSQL Row-Level Security enforces access control at the database kernel.
+### [lld-kata](https://github.com/TanKaizokuO/lld-kata)
+Eight machine-coding problems in Python, each with a named design pattern, a trade-offs write-up and real concurrency tests where the problem needs them; standard library only.
 
-### [backend-curriculum](https://github.com/TanKaizokuO/backend-curriculum)
-Twenty-eight lessons that build one JSON API, from a raw socket to a deployed container, then through testing, scaling, security and distributed systems. Python with FastAPI, parallel JavaScript/Express track.
+**Also:** [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [Sibyl-SQL](https://github.com/TanKaizokuO/Sibyl_SQL) · [contextprune](https://github.com/TanKaizokuO/contextprune) · [hue](https://github.com/TanKaizokuO/hue)
