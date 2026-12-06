@@ -35,11 +35,11 @@ Citizen applications and an officer review queue with evidence-backed document c
 
 Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototype that covered three end-to-end application workflows.
 
-#### <kbd>AI agents</kbd> &nbsp; [nakama_kun](https://github.com/TanKaizokuO/nakama_kun)
+#### <kbd>AI agents</kbd> &nbsp; [nakama](https://github.com/TanKaizokuO/nakama)
 
 A LangGraph coding agent with a separate verifier. A supervisor decomposes the goal and dispatches specialised Coder, Tester, Security, Retriever, Reviewer and Verifier agents, and every file write and command output is cross-checked against the workspace before the run moves on. Failures stay in memory for the rest of the loop, so the planner stops repeating a mistake it has already made.
 
-Final reports use <kbd>[files observed on disk and parsed test results](https://github.com/TanKaizokuO/nakama_kun/blob/HEAD/docs/design/REPORTING_VALIDATION.md)</kbd>, not the agent’s recollection of what it ran.
+Final reports use <kbd>[files observed on disk and parsed test results](https://github.com/TanKaizokuO/nakama/blob/HEAD/docs/design/REPORTING_VALIDATION.md)</kbd>, not the agent’s recollection of what it ran.
 
 #### <kbd>Deployment</kbd> &nbsp; [Relay](https://github.com/TanKaizokuO/relay)
 
