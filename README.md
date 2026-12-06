@@ -16,7 +16,7 @@
 Production full-stack and backend engineering, cloud infrastructure, deployment and CI/CD, combined with AI integration and AI agent development; promoted from SDE Intern.
 
 ### Research Intern, INSA Hauts-de-France (LAMIH), France
-Working under [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/), Associate Professor and member of the LAMIH laboratory, in a research environment focused on computer vision, deep learning and applied AI; topic: verified, concept-grounded explanations for visual recognition.
+Working under [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/), Associate Professor and member of the LAMIH laboratory, in a research environment focused on computer vision, deep learning and applied AI; topic: Verified Concept-Grounded Explanations for Visual Recognition.
 
 # Featured Projects
 
