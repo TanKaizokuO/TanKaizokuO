@@ -16,6 +16,7 @@ I build software whose results you can check. I want users to see why a decision
 <p>
   <a href="https://www.linkedin.com/in/tanishq-bhattacharjee-44ba7b325/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-15323f?style=flat-square" /></a>
   <a href="mailto:tanishqbhattacharjee03@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-15323f?style=flat-square" /></a>
+  <a href="./Tanishq_Bhattacharjee_Resume.pdf"><img alt="Resume" src="https://img.shields.io/badge/Resume-15323f?style=flat-square" /></a>
   <a href="#engineering-log"><img alt="Projects" src="https://img.shields.io/badge/Projects-15323f?style=flat-square" /></a>
 </p>
 
