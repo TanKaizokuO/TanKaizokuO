@@ -38,9 +38,9 @@ Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototyp
 
 #### <kbd>AI agents</kbd> &nbsp; [nakama](https://github.com/TanKaizokuO/nakama)
 
-A LangGraph coding agent with a separate verifier. A supervisor decomposes the goal and dispatches specialised Coder, Tester, Security, Retriever, Reviewer and Verifier agents, and every file write and command output is cross-checked against the workspace before the run moves on. Failures stay in memory for the rest of the loop, so the planner stops repeating a mistake it has already made.
+A LangGraph coding agent that requires evidence from the workspace and parsed test results before reporting a modifying task as successful. It confines file tools to the workspace, requires approval for risky commands, and shares a task budget across specialists and retries.
 
-Final reports use <kbd>[files observed on disk and parsed test results](https://github.com/TanKaizokuO/nakama/blob/HEAD/docs/design/REPORTING_VALIDATION.md)</kbd>, not the agent’s recollection of what it ran.
+<kbd>[20/20 task cases and 4/4 fault cases passed](https://github.com/TanKaizokuO/nakama/actions/runs/48007777664/job/147278043553)</kbd> in [offline CI replay](https://github.com/TanKaizokuO/nakama/blob/92ec6934cae53a93d4a5e8e296c4488cf89d298d/bench/README.md), using scripted model responses rather than live inference.
 
 #### <kbd>Deployment</kbd> &nbsp; [Relay](https://github.com/TanKaizokuO/relay)
 
