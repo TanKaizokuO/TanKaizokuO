@@ -63,28 +63,46 @@ A background-job service packaged with Docker Compose, with retries, crash recov
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
 <p>
-  <sub><code>BUILD</code></sub><br />
+  <sub><code>LANGUAGES</code></sub><br />
+  <img alt="Python" src="https://img.shields.io/badge/Python-15323f?style=flat-square&logo=python&logoColor=d9b779" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-15323f?style=flat-square&logo=typescript&logoColor=d9b779" />
+  <img alt="Go" src="https://img.shields.io/badge/Go-15323f?style=flat-square&logo=go&logoColor=d9b779" />
+  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-15323f?style=flat-square&logo=cplusplus&logoColor=d9b779" />
+  <img alt="SQL" src="https://img.shields.io/badge/SQL-15323f?style=flat-square" />
+  <img alt="Bash" src="https://img.shields.io/badge/Bash-15323f?style=flat-square&logo=gnubash&logoColor=d9b779" />
+</p>
+
+<p>
+  <sub><code>FRONTEND</code></sub><br />
   <img alt="React" src="https://img.shields.io/badge/React-15323f?style=flat-square&logo=react&logoColor=d9b779" />
   <img alt="Next.js" src="https://img.shields.io/badge/Next.js-15323f?style=flat-square&logo=nextdotjs&logoColor=d9b779" />
   <img alt="Tailwind" src="https://img.shields.io/badge/Tailwind-15323f?style=flat-square&logo=tailwindcss&logoColor=d9b779" />
   <img alt="Flutter" src="https://img.shields.io/badge/Flutter-15323f?style=flat-square&logo=flutter&logoColor=d9b779" />
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-15323f?style=flat-square&logo=nodedotjs&logoColor=d9b779" />
-  <img alt="Python" src="https://img.shields.io/badge/Python-15323f?style=flat-square&logo=python&logoColor=d9b779" />
-  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-15323f?style=flat-square&logo=fastapi&logoColor=d9b779" />
 </p>
 
 <p>
-  <sub><code>AGENTS</code></sub><br />
+  <sub><code>BACKEND</code></sub><br />
+  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-15323f?style=flat-square&logo=nodedotjs&logoColor=d9b779" />
+  <img alt="FastAPI" src="https://img.shields.io/badge/FastAPI-15323f?style=flat-square&logo=fastapi&logoColor=d9b779" />
+  <img alt="Express.js" src="https://img.shields.io/badge/Express.js-15323f?style=flat-square&logo=express&logoColor=d9b779" />
+  <img alt="gRPC" src="https://img.shields.io/badge/gRPC-15323f?style=flat-square" />
+</p>
+
+<p>
+  <sub><code>AI &amp; AGENTS</code></sub><br />
   <img alt="LangGraph" src="https://img.shields.io/badge/LangGraph-15323f?style=flat-square&logo=langchain&logoColor=d9b779" />
   <img alt="LangChain" src="https://img.shields.io/badge/LangChain-15323f?style=flat-square&logo=langchain&logoColor=d9b779" />
   <img alt="LlamaIndex" src="https://img.shields.io/badge/LlamaIndex-15323f?style=flat-square" />
+  <img alt="MCP" src="https://img.shields.io/badge/MCP-15323f?style=flat-square&logo=modelcontextprotocol&logoColor=d9b779" />
+  <img alt="RAG" src="https://img.shields.io/badge/RAG-15323f?style=flat-square" />
+</p>
+
+<p>
+  <sub><code>ML &amp; INFERENCE</code></sub><br />
   <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-15323f?style=flat-square&logo=pytorch&logoColor=d9b779" />
   <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-15323f?style=flat-square&logo=huggingface&logoColor=d9b779" />
   <img alt="vLLM" src="https://img.shields.io/badge/vLLM-15323f?style=flat-square&logo=vllm&logoColor=d9b779" />
   <img alt="Ollama" src="https://img.shields.io/badge/Ollama-15323f?style=flat-square&logo=ollama&logoColor=d9b779" />
-  <img alt="MCP" src="https://img.shields.io/badge/MCP-15323f?style=flat-square&logo=modelcontextprotocol&logoColor=d9b779" />
-  <img alt="RAG" src="https://img.shields.io/badge/RAG-15323f?style=flat-square" />
 </p>
 
 <p>
@@ -94,21 +112,31 @@ A background-job service packaged with Docker Compose, with retries, crash recov
   <img alt="MongoDB" src="https://img.shields.io/badge/MongoDB-15323f?style=flat-square&logo=mongodb&logoColor=d9b779" />
   <img alt="Redis" src="https://img.shields.io/badge/Redis-15323f?style=flat-square&logo=redis&logoColor=d9b779" />
   <img alt="Kafka" src="https://img.shields.io/badge/Kafka-15323f?style=flat-square&logo=apachekafka&logoColor=d9b779" />
-  <img alt="Elasticsearch" src="https://img.shields.io/badge/Elasticsearch-15323f?style=flat-square&logo=elasticsearch&logoColor=d9b779" />
-  <img alt="Supabase" src="https://img.shields.io/badge/Supabase-15323f?style=flat-square&logo=supabase&logoColor=d9b779" />
-  <img alt="pandas" src="https://img.shields.io/badge/pandas-15323f?style=flat-square&logo=pandas&logoColor=d9b779" />
 </p>
 
 <p>
-  <sub><code>RUN</code></sub><br />
-  <img alt="Go" src="https://img.shields.io/badge/Go-15323f?style=flat-square&logo=go&logoColor=d9b779" />
-  <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-15323f?style=flat-square&logo=cplusplus&logoColor=d9b779" />
+  <sub><code>INFRASTRUCTURE</code></sub><br />
+  <img alt="AWS" src="https://img.shields.io/badge/AWS-15323f?style=flat-square" />
   <img alt="Docker" src="https://img.shields.io/badge/Docker-15323f?style=flat-square&logo=docker&logoColor=d9b779" />
+  <img alt="Kubernetes" src="https://img.shields.io/badge/Kubernetes-15323f?style=flat-square&logo=kubernetes&logoColor=d9b779" />
+  <img alt="Terraform" src="https://img.shields.io/badge/Terraform-15323f?style=flat-square&logo=terraform&logoColor=d9b779" />
   <img alt="Linux" src="https://img.shields.io/badge/Linux-15323f?style=flat-square&logo=linux&logoColor=d9b779" />
   <img alt="Nginx" src="https://img.shields.io/badge/Nginx-15323f?style=flat-square&logo=nginx&logoColor=d9b779" />
-  <img alt="GitHub Actions" src="https://img.shields.io/badge/Actions-15323f?style=flat-square&logo=githubactions&logoColor=d9b779" />
-  <img alt="Cloudflare" src="https://img.shields.io/badge/Cloudflare-15323f?style=flat-square&logo=cloudflare&logoColor=d9b779" />
-  <img alt="AWS" src="https://img.shields.io/badge/AWS-15323f?style=flat-square" />
+</p>
+
+<p>
+  <sub><code>TEST &amp; OBSERVE</code></sub><br />
+  <img alt="Pytest" src="https://img.shields.io/badge/Pytest-15323f?style=flat-square&logo=pytest&logoColor=d9b779" />
+  <img alt="Playwright" src="https://img.shields.io/badge/Playwright-15323f?style=flat-square" />
+  <img alt="Grafana" src="https://img.shields.io/badge/Grafana-15323f?style=flat-square&logo=grafana&logoColor=d9b779" />
+  <img alt="Langfuse" src="https://img.shields.io/badge/Langfuse-15323f?style=flat-square" />
+</p>
+
+<p>
+  <sub><code>DEV TOOLS</code></sub><br />
+  <img alt="Git" src="https://img.shields.io/badge/Git-15323f?style=flat-square&logo=git&logoColor=d9b779" />
+  <img alt="GitHub" src="https://img.shields.io/badge/GitHub-15323f?style=flat-square&logo=github&logoColor=d9b779" />
+  <img alt="GitHub Actions" src="https://img.shields.io/badge/GitHub%20Actions-15323f?style=flat-square&logo=githubactions&logoColor=d9b779" />
 </p>
 
 ### More work
