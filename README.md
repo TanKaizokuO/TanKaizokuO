@@ -30,19 +30,19 @@ I build software whose results you can check. I want users to see why a decision
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-#### <kbd>Full stack</kbd> &nbsp; [Sewa Setu](https://github.com/TanKaizokuO/sewa-setu) &nbsp; <kbd><a href="https://sewa-setu-app.vercel.app">Live demo</a></kbd>
+#### <kbd>Full stack</kbd> &nbsp; [sewa-setu](https://github.com/TanKaizokuO/sewa-setu) &nbsp; <kbd><a href="https://sewa-setu-app.vercel.app">Live demo</a></kbd>
 
 Citizen applications and an officer review queue with evidence-backed document checks. A citizen finds a service by asking in Hindi, applies with a form pre-filled from DigiLocker, and every document is read and cross-checked against that form before submission. Officers then work a queue sorted by predicted SLA-breach risk, where each AI verdict is a per-field match or mismatch they can override, and district administrators see demand forecasts and the cases predicted to breach next.
 
 Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototype that covered three end-to-end application workflows.
 
-#### <kbd>AI agents</kbd> &nbsp; [nakama](https://github.com/TanKaizokuO/nakama)
+#### <kbd>AI agents</kbd> &nbsp; [Nakama-Kun-Autonomous_Coding_Agent](https://github.com/TanKaizokuO/nakama)
 
 A LangGraph coding agent that requires evidence from the workspace and parsed test results before reporting a modifying task as successful. It confines file tools to the workspace, requires approval for risky commands, and shares a task budget across specialists and retries.
 
 <kbd>[20/20 task cases and 4/4 fault cases passed](https://github.com/TanKaizokuO/nakama/actions/runs/48007777664/job/147278043553)</kbd> in [offline CI replay](https://github.com/TanKaizokuO/nakama/blob/92ec6934cae53a93d4a5e8e296c4488cf89d298d/bench/README.md), using scripted model responses rather than live inference.
 
-#### <kbd>Deployment</kbd> &nbsp; [Relay](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue)
+#### <kbd>Deployment</kbd> &nbsp; [Relay-Durable_Job_Queue](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue)
 
 A background-job service packaged with Docker Compose, with retries, crash recovery, and Prometheus metrics. FastAPI accepts the job, Redis Streams carries it across high, normal and low priority queues, and a worker writes its effect and completion row in one PostgreSQL transaction, so a redelivered job cannot repeat that effect. A reaper claims entries left idle by a dead worker, a scheduler promotes delayed and retried jobs, and anything that exhausts its attempts lands in a dead-letter queue you can replay.
 
@@ -144,13 +144,13 @@ A background-job service packaged with Docker Compose, with retries, crash recov
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-**[hakari](https://github.com/TanKaizokuO/Hakari-Local_LLM_Supervisor)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server&nbsp;·&nbsp;v0.2.0</kbd>\
+**[Hakari-Local_LLM_Supervisor](https://github.com/TanKaizokuO/Hakari-Local_LLM_Supervisor)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server&nbsp;·&nbsp;v0.2.0</kbd>\
 Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware. If `llama-server` is killed, the next request relaunches it and still gets an answer.
 
-**[Project Sauron](https://github.com/TanKaizokuO/Project_Sauron-DPDP_Compliance_Auditor)** &nbsp;<kbd>0.900&nbsp;F1&nbsp;·&nbsp;DPDP&nbsp;Act&nbsp;2023</kbd>\
+**[Project_Sauron-DPDP_Compliance_Auditor](https://github.com/TanKaizokuO/Project_Sauron-DPDP_Compliance_Auditor)** &nbsp;<kbd>0.900&nbsp;F1&nbsp;·&nbsp;DPDP&nbsp;Act&nbsp;2023</kbd>\
 Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project_Sauron-DPDP_Compliance_Auditor/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
 
-**[hue](https://github.com/TanKaizokuO/Hue-Wallpaper_Theme_Generator)** &nbsp;<kbd>Python&nbsp;·&nbsp;GTK4&nbsp;·&nbsp;v0.1.1</kbd>\
+**[Hue-Wallpaper_Theme_Generator](https://github.com/TanKaizokuO/Hue-Wallpaper_Theme_Generator)** &nbsp;<kbd>Python&nbsp;·&nbsp;GTK4&nbsp;·&nbsp;v0.1.1</kbd>\
 Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs. Each release ships a `.deb`, which CI builds and installs.
 
-**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [contextprune](https://github.com/TanKaizokuO/ContextPrune-Agent_Context_Pruning)
+**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [ContextPrune-Agent_Context_Pruning](https://github.com/TanKaizokuO/ContextPrune-Agent_Context_Pruning)
