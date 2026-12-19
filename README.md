@@ -42,11 +42,11 @@ A LangGraph coding agent that requires evidence from the workspace and parsed te
 
 <kbd>[20/20 task cases and 4/4 fault cases passed](https://github.com/TanKaizokuO/nakama/actions/runs/48007777664/job/147278043553)</kbd> in [offline CI replay](https://github.com/TanKaizokuO/nakama/blob/92ec6934cae53a93d4a5e8e296c4488cf89d298d/bench/README.md), using scripted model responses rather than live inference.
 
-#### <kbd>Deployment</kbd> &nbsp; [Relay](https://github.com/TanKaizokuO/relay)
+#### <kbd>Deployment</kbd> &nbsp; [Relay](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue)
 
 A background-job service packaged with Docker Compose, with retries, crash recovery, and Prometheus metrics. FastAPI accepts the job, Redis Streams carries it across high, normal and low priority queues, and a worker writes its effect and completion row in one PostgreSQL transaction, so a redelivered job cannot repeat that effect. A reaper claims entries left idle by a dead worker, a scheduler promotes delayed and retried jobs, and anything that exhausts its attempts lands in a dead-letter queue you can replay.
 
-<kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/relay/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill.
+<kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill. The test predates v0.1.0 and has not been rerun since.
 
 <p align="center">
   <a href="https://github.com/TanKaizokuO/sewa-setu#-screenshots">
@@ -67,6 +67,7 @@ A background-job service packaged with Docker Compose, with retries, crash recov
   <img alt="Python" src="https://img.shields.io/badge/Python-15323f?style=flat-square&logo=python&logoColor=d9b779" />
   <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-15323f?style=flat-square&logo=typescript&logoColor=d9b779" />
   <img alt="Go" src="https://img.shields.io/badge/Go-15323f?style=flat-square&logo=go&logoColor=d9b779" />
+  <img alt="Rust" src="https://img.shields.io/badge/Rust-15323f?style=flat-square&logo=rust&logoColor=d9b779" />
   <img alt="C++" src="https://img.shields.io/badge/C%2B%2B-15323f?style=flat-square&logo=cplusplus&logoColor=d9b779" />
   <img alt="SQL" src="https://img.shields.io/badge/SQL-15323f?style=flat-square&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSIyNCIgaGVpZ2h0PSIyNCIgdmlld0JveD0iMCAwIDMyIDMyIj48cGF0aCBmaWxsPSIjZDliNzc5IiBkPSJNMjQgMjFWOWgtMnYxNGg4di0yek0xOCA5aC00YTIgMiAwIDAgMC0yIDJ2MTBhMiAyIDAgMCAwIDIgMmgxdjJhMiAyIDAgMCAwIDIgMmgydi0yaC0ydi0yaDFhMiAyIDAgMCAwIDItMlYxMWEyIDIgMCAwIDAtMi0ybS00IDEyVjExaDR2MTBabS02IDJIMnYtMmg2di00SDRhMiAyIDAgMCAxLTItMnYtNGEyIDIgMCAwIDEgMi0yaDZ2Mkg0djRoNGEyIDIgMCAwIDEgMiAydjRhMiAyIDAgMCAxLTIgMiIvPjwvc3ZnPg%3D%3D" />
   <img alt="Bash" src="https://img.shields.io/badge/Bash-15323f?style=flat-square&logo=gnubash&logoColor=d9b779" />
@@ -143,13 +144,13 @@ A background-job service packaged with Docker Compose, with retries, crash recov
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-**[hakari](https://github.com/TanKaizokuO/hakari)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server</kbd>\
-Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware.
+**[hakari](https://github.com/TanKaizokuO/Hakari-Local_LLM_Supervisor)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server&nbsp;·&nbsp;v0.2.0</kbd>\
+Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware. If `llama-server` is killed, the next request relaunches it and still gets an answer.
 
-**[Project Sauron](https://github.com/TanKaizokuO/Project-Sauron)** &nbsp;<kbd>0.900&nbsp;F1&nbsp;·&nbsp;DPDP&nbsp;Act&nbsp;2023</kbd>\
-Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project-Sauron/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
+**[Project Sauron](https://github.com/TanKaizokuO/Project_Sauron-DPDP_Compliance_Auditor)** &nbsp;<kbd>0.900&nbsp;F1&nbsp;·&nbsp;DPDP&nbsp;Act&nbsp;2023</kbd>\
+Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project_Sauron-DPDP_Compliance_Auditor/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
 
-**[hue](https://github.com/TanKaizokuO/hue)** &nbsp;<kbd>Python&nbsp;·&nbsp;GTK4</kbd>\
-Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs.
+**[hue](https://github.com/TanKaizokuO/Hue-Wallpaper_Theme_Generator)** &nbsp;<kbd>Python&nbsp;·&nbsp;GTK4&nbsp;·&nbsp;v0.1.1</kbd>\
+Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs. Each release ships a `.deb`, which CI builds and installs.
 
-**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [Sibyl SQL](https://github.com/TanKaizokuO/Sibyl_SQL) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [contextprune](https://github.com/TanKaizokuO/contextprune)
+**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [contextprune](https://github.com/TanKaizokuO/ContextPrune-Agent_Context_Pruning)
