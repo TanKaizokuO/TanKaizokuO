@@ -23,6 +23,9 @@ I build software whose results you can check. I want users to see why a decision
 > **AI Software Engineer Intern · Agrawal App Pvt. Ltd.**<br />
 > <sub>Engineering on [Agrawal App](https://www.agrawal.app), one home for the Agrawal community.</sub>
 
+> **Research Intern · INSA Hauts-de-France (LAMIH)**<br />
+> <sub>Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).</sub>
+
 ### Engineering Log
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
@@ -157,6 +160,3 @@ Wallet service with a double-entry ledger. Every money movement is a pair of ent
 Workbench for question answering over your own documents. It chunks, searches and answers with citations, and benchmarks configurations against questions whose relevant passages are known. On held-out documents its recommender [did not beat the fixed default](https://github.com/TanKaizokuO/Retrivex-RAG_Pipeline_Workbench#measured-results) (mean MRR@10 0.773 against 0.792), and the README says so.
 
 **Also:** [ContextPrune-Agent_Context_Pruning](https://github.com/TanKaizokuO/ContextPrune-Agent_Context_Pruning) · [Hue-Wallpaper_Theme_Generator](https://github.com/TanKaizokuO/Hue-Wallpaper_Theme_Generator) · [LLD-Kata-Machine_Coding_Problems](https://github.com/TanKaizokuO/LLD-Kata-Machine_Coding_Problems) · [Research-Assistant-Multi_Source_RAG_Agent](https://github.com/TanKaizokuO/Research-Assistant-Multi_Source_RAG_Agent) · [Project-Sauron-DPDP_Compliance_Auditor](https://github.com/TanKaizokuO/Project-Sauron-DPDP_Compliance_Auditor)
-
-> **Research Intern · INSA Hauts-de-France (LAMIH)**<br />
-> <sub>Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).</sub>
