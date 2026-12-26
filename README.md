@@ -23,24 +23,21 @@ I build software whose results you can check. I want users to see why a decision
 > **AI Software Engineer Intern · Agrawal App Pvt. Ltd.**<br />
 > <sub>Engineering on [Agrawal App](https://www.agrawal.app), one home for the Agrawal community.</sub>
 
-> **Research Intern · INSA Hauts-de-France (LAMIH)**<br />
-> <sub>Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).</sub>
-
 ### Engineering Log
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
-#### <kbd>Full stack</kbd> &nbsp; [sewa-setu](https://github.com/TanKaizokuO/sewa-setu) &nbsp; <kbd><a href="https://sewa-setu-app.vercel.app">Live demo</a></kbd>
+#### <kbd>Flagship</kbd> &nbsp; Secure AI Agent System
 
-Citizen applications and an officer review queue with evidence-backed document checks. A citizen finds a service by asking in Hindi, applies with a form pre-filled from DigiLocker, and every document is read and cross-checked against that form before submission. Officers then work a queue sorted by predicted SLA-breach risk, where each AI verdict is a per-field match or mismatch they can override, and district administrators see demand forecasts and the cases predicted to breach next.
+An autonomous coding agent that stays safe even when its model is fooled. A governance gateway written in Rust sits in front of [Nakama-Kun](https://github.com/TanKaizokuO/Nakama-Kun-Autonomous_Coding_Agent), a LangGraph coding agent, and handles identity, policy, the kill switch, detections, audit and signed recordings. In the demo a planted prompt injection fools a scripted model at every step: the gateway refuses each call, raises alerts and revokes the task's credentials, and the signed recording of the session still verifies with the gateway stopped.
 
-Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototype that covered three end-to-end application workflows.
+<kbd>[20/20 task cases and 4/4 fault cases passed](https://github.com/TanKaizokuO/Nakama-Kun-Autonomous_Coding_Agent/actions/runs/48007777664/job/147278043553)</kbd> for the agent in [offline CI replay](https://github.com/TanKaizokuO/Nakama-Kun-Autonomous_Coding_Agent/blob/92ec6934cae53a93d4a5e8e296c4488cf89d298d/bench/README.md), using scripted model responses rather than live inference. The agent is public. The source of the full stack is private, and a download is planned with my portfolio site.
 
-#### <kbd>AI agents</kbd> &nbsp; [Nakama-Kun-Autonomous_Coding_Agent](https://github.com/TanKaizokuO/nakama)
+#### <kbd>AI agents</kbd> &nbsp; [AgentTrace-CI_Incident_Diagnosis_Agent](https://github.com/TanKaizokuO/AgentTrace-CI_Incident_Diagnosis_Agent)
 
-A LangGraph coding agent that requires evidence from the workspace and parsed test results before reporting a modifying task as successful. It confines file tools to the workspace, requires approval for risky commands, and shares a task budget across specialists and retries.
+An agent that reads a failed CI run or a GitHub issue and proposes a diagnosis with quoted evidence, or says that it cannot tell. It is a LangGraph agent with a cap on tool calls and a token budget, and read-only tools on two MCP servers. It checks what the tools return for planted instructions and drops any quote the tools never returned.
 
-<kbd>[20/20 task cases and 4/4 fault cases passed](https://github.com/TanKaizokuO/nakama/actions/runs/48007777664/job/147278043553)</kbd> in [offline CI replay](https://github.com/TanKaizokuO/nakama/blob/92ec6934cae53a93d4a5e8e296c4488cf89d298d/bench/README.md), using scripted model responses rather than live inference.
+<kbd>[73 golden incidents scored in CI](https://github.com/TanKaizokuO/AgentTrace-CI_Incident_Diagnosis_Agent/blob/HEAD/docs/evals.md)</kbd> before a change can merge. The labels were written by an AI model and have not been checked in depth, so the scores are not independent evidence.
 
 #### <kbd>Deployment</kbd> &nbsp; [Relay-Durable_Job_Queue](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue)
 
@@ -48,8 +45,14 @@ A background-job service packaged with Docker Compose, with retries, crash recov
 
 <kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill. The test predates v0.1.0 and has not been rerun since.
 
+#### <kbd>Full stack</kbd> &nbsp; [Sewa-Setu-AI_Citizen_Services_Portal](https://github.com/TanKaizokuO/Sewa-Setu-AI_Citizen_Services_Portal) &nbsp; <kbd><a href="https://sewa-setu-app.vercel.app">Live demo</a></kbd>
+
+Citizen applications and an officer review queue with evidence-backed document checks. A citizen finds a service by asking in Hindi, applies with a form pre-filled from DigiLocker, and every document is read and cross-checked against that form before submission. Officers then work a queue sorted by predicted SLA-breach risk, where each AI verdict is a per-field match or mismatch they can override, and district administrators see demand forecasts and the cases predicted to breach next.
+
+Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototype that covered three end-to-end application workflows.
+
 <p align="center">
-  <a href="https://github.com/TanKaizokuO/sewa-setu#-screenshots">
+  <a href="https://github.com/TanKaizokuO/Sewa-Setu-AI_Citizen_Services_Portal#-screenshots">
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="./officer-queue-dark.png" />
       <img width="560" src="./officer-queue.png" alt="Sewa Setu officer queue showing application status, document-check results, and deadline risk" />
@@ -147,10 +150,13 @@ A background-job service packaged with Docker Compose, with retries, crash recov
 **[Hakari-Local_LLM_Supervisor](https://github.com/TanKaizokuO/Hakari-Local_LLM_Supervisor)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server&nbsp;·&nbsp;v0.2.0</kbd>\
 Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware. If `llama-server` is killed, the next request relaunches it and still gets an answer.
 
-**[Project_Sauron-DPDP_Compliance_Auditor](https://github.com/TanKaizokuO/Project_Sauron-DPDP_Compliance_Auditor)** &nbsp;<kbd>0.900&nbsp;F1&nbsp;·&nbsp;DPDP&nbsp;Act&nbsp;2023</kbd>\
-Privacy auditor that maps source-backed findings to India's DPDP Act 2023 and Rules 2025. It scored **0.900 F1** on the [47-issue OWASP Juice Shop reference used to develop the rules](https://github.com/TanKaizokuO/Project_Sauron-DPDP_Compliance_Auditor/blob/HEAD/accuracy/README.md#published-figures-and-reproduction).
+**[PayFlow-Double_Entry_Wallet_Service](https://github.com/TanKaizokuO/PayFlow-Double_Entry_Wallet_Service)** &nbsp;<kbd>FastAPI&nbsp;·&nbsp;PostgreSQL&nbsp;·&nbsp;Redis</kbd>\
+Wallet service with a double-entry ledger. Every money movement is a pair of entries that sum to zero, written in one transaction with its idempotency answer, outbox event and audit row. Its [history check](https://github.com/TanKaizokuO/PayFlow-Double_Entry_Wallet_Service#how-correctness-is-proven) ran 3,696 events with 17 crashes over 5 seeds and found 0 violations, on one laptop.
 
-**[Hue-Wallpaper_Theme_Generator](https://github.com/TanKaizokuO/Hue-Wallpaper_Theme_Generator)** &nbsp;<kbd>Python&nbsp;·&nbsp;GTK4&nbsp;·&nbsp;v0.1.1</kbd>\
-Python CLI and GTK4 app that turn wallpapers into Linux desktop themes. hue previews palette contrast, applies themes to detected apps, and can restore the original configs. Each release ships a `.deb`, which CI builds and installs.
+**[Retrivex-RAG_Pipeline_Workbench](https://github.com/TanKaizokuO/Retrivex-RAG_Pipeline_Workbench)** &nbsp;<kbd>FastAPI&nbsp;·&nbsp;Next.js&nbsp;·&nbsp;pgvector</kbd>\
+Workbench for question answering over your own documents. It chunks, searches and answers with citations, and benchmarks configurations against questions whose relevant passages are known. On held-out documents its recommender [did not beat the fixed default](https://github.com/TanKaizokuO/Retrivex-RAG_Pipeline_Workbench#measured-results) (mean MRR@10 0.773 against 0.792), and the README says so.
 
-**Also:** [lld-kata](https://github.com/TanKaizokuO/lld-kata) · [research-assistant](https://github.com/TanKaizokuO/research-assistant) · [ContextPrune-Agent_Context_Pruning](https://github.com/TanKaizokuO/ContextPrune-Agent_Context_Pruning)
+**Also:** [ContextPrune-Agent_Context_Pruning](https://github.com/TanKaizokuO/ContextPrune-Agent_Context_Pruning) · [Hue-Wallpaper_Theme_Generator](https://github.com/TanKaizokuO/Hue-Wallpaper_Theme_Generator) · [LLD-Kata-Machine_Coding_Problems](https://github.com/TanKaizokuO/LLD-Kata-Machine_Coding_Problems) · [Research-Assistant-Multi_Source_RAG_Agent](https://github.com/TanKaizokuO/Research-Assistant-Multi_Source_RAG_Agent) · [Project-Sauron-DPDP_Compliance_Auditor](https://github.com/TanKaizokuO/Project-Sauron-DPDP_Compliance_Auditor)
+
+> **Research Intern · INSA Hauts-de-France (LAMIH)**<br />
+> <sub>Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).</sub>
