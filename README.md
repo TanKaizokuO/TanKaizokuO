@@ -26,6 +26,16 @@ I build software whose results you can check. I want users to see why a decision
 > **Research Intern · INSA Hauts-de-France (LAMIH)**<br />
 > <sub>Verified concept-grounded explanations for visual recognition, with [Dr. Chloé Hiba Alqasir](https://halqasir.github.io/).</sub>
 
+### Claims you can check
+
+| Role | Claim | Proof | Known limit |
+|---|---|---|---|
+| Backend | Relay lost 0 of 2,000 jobs with 8 workers and 1 reaper killed | [CI run](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue/actions/runs/52004050262/job/160790783979) · [test](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue/blob/HEAD/tests/chaos/test_chaos.py) | Single machine |
+| Backend | PayFlow's database refuses a ledger transaction that does not balance | [Trigger](https://github.com/TanKaizokuO/PayFlow-Double_Entry_Wallet_Service/blob/HEAD/migrations/versions/0003_ledger.py) · [test](https://github.com/TanKaizokuO/PayFlow-Double_Entry_Wallet_Service/blob/HEAD/tests/integration/test_db_invariants.py) | Not deployed. Claude wrote the code from my spec |
+| AI agents | AgentTrace passed 48 of 63 incidents | [Results](https://github.com/TanKaizokuO/AgentTrace-CI_Incident_Diagnosis_Agent/blob/HEAD/docs/evals.md) | 5 of 10 on held-out incidents. One run, AI-written labels |
+| AI search | Hybrid search with reranking put a right paper in the top 10 for 94% of questions | [Results](https://github.com/TanKaizokuO/BioMedical-QA-Claim_Attribution_RAG#the-result-so-far-dev-split-automatic-judge) | 100 development questions, about 2M abstracts |
+| Research | Citing while writing beat citing afterwards by 0.140 citation F1 | [Results](https://github.com/TanKaizokuO/BioMedical-QA-Claim_Attribution_RAG/blob/HEAD/docs/harvest/joint_citation_f1_fp05_guided_v4.md) | Largest gap of nine development runs. The judge is a model, and the test set has not been run |
+
 ### Engineering Log
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
@@ -46,7 +56,7 @@ An agent that reads a failed CI run or a GitHub issue and proposes a diagnosis w
 
 A background-job service packaged with Docker Compose, with retries, crash recovery, and Prometheus metrics. FastAPI accepts the job, Redis Streams carries it across high, normal and low priority queues, and a worker writes its effect and completion row in one PostgreSQL transaction, so a redelivered job cannot repeat that effect. A reaper claims entries left idle by a dead worker, a scheduler promotes delayed and retried jobs, and anything that exhausts its attempts lands in a dead-letter queue you can replay.
 
-<kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill. The test predates v0.1.0 and has not been rerun since.
+<kbd>[0 of 2,000 jobs lost and 0 duplicate effects](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue/blob/HEAD/bench/RESULTS.md#chaos-test)</kbd> in a single-machine test with eight worker kills and one reaper kill. CI repeats it on every push, [most recently on 26 December 2026](https://github.com/TanKaizokuO/Relay-Durable_Job_Queue/actions/runs/52004050262/job/160790783979).
 
 #### <kbd>Full stack</kbd> &nbsp; [Sewa-Setu-AI_Citizen_Services_Portal](https://github.com/TanKaizokuO/Sewa-Setu-AI_Citizen_Services_Portal) &nbsp; <kbd><a href="https://sewa-setu-app.vercel.app">Live demo</a></kbd>
 
@@ -151,7 +161,7 @@ Placed <kbd>first at the Sewa Setu hackathon</kbd> with a solo, 30-hour prototyp
 <picture><source media="(prefers-color-scheme: dark)" srcset="./wave.svg" /><img src="./wave-light.svg" width="100%" alt="" /></picture>
 
 **[Hakari-Local_LLM_Supervisor](https://github.com/TanKaizokuO/Hakari-Local_LLM_Supervisor)** &nbsp;<kbd>Go&nbsp;·&nbsp;llama-server&nbsp;·&nbsp;v0.2.0</kbd>\
-Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware. If `llama-server` is killed, the next request relaunches it and still gets an answer.
+Go supervisor that serves local GGUF models over Ollama- and OpenAI-compatible APIs. It launches `llama-server` to measure how much of each model fits on the GPU and caches the result for that hardware. If `llama-server` is killed, the next request relaunches it and still gets an answer. [Tested on the CPU only](https://github.com/TanKaizokuO/Hakari-Local_LLM_Supervisor#limitations) so far, not on a real GPU.
 
 **[PayFlow-Double_Entry_Wallet_Service](https://github.com/TanKaizokuO/PayFlow-Double_Entry_Wallet_Service)** &nbsp;<kbd>FastAPI&nbsp;·&nbsp;PostgreSQL&nbsp;·&nbsp;Redis</kbd>\
 Wallet service with a double-entry ledger. Every money movement is a pair of entries that sum to zero, written in one transaction with its idempotency answer, outbox event and audit row. Its [history check](https://github.com/TanKaizokuO/PayFlow-Double_Entry_Wallet_Service#how-correctness-is-proven) ran 3,696 events with 17 crashes over 5 seeds and found 0 violations, on one laptop.
